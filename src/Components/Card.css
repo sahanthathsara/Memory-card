@@ -1,0 +1,27 @@
+.card {
+  perspective: 1000px;
+}
+
+.card > div {
+  width: 100px;
+  height: 100px;
+  position: relative;
+  transition: transform 0.5s;
+  transform-style: preserve-3d;
+}
+
+.card .flipped {
+  transform: rotateY(180deg);
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  position: absolute;
+  backface-visibility: hidden;
+}
+
+.card .front {
+  transform: rotateY(180deg);
+}
