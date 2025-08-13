@@ -107,7 +107,7 @@ function Board() {
   return (
     <div>
       <h1>Memory Card Game</h1>
-      <h2>Time Left: {timeLeft}s</h2>
+      <h2>Time Remaining: {timeLeft}s</h2>
       <h2>Score: {score}</h2>
       <button onClick={shuffleCards}>Restart Game</button>
       <div className="card-grid">
